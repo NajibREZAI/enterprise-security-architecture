@@ -1,4 +1,4 @@
-# 🔍 Enterprise Security Gap Analysis
+# Enterprise Security Gap Analysis
 
 **Organisation:** FinRetail Global Pty Ltd  
 **Prepared by:** Najib Rezai
