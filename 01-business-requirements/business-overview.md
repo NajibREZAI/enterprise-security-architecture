@@ -181,6 +181,3 @@ implementation and effectiveness validation.
 > project is developed by **Najib Rezai** for educational,
 > practical demonstration and professional cybersecurity
 > portfolio purposes within a simulated enterprise environment.
-
-**Case Study Source:** Zero to Cybersecurity Hero —
-Enterprise Security Architecture Design Workshop.
