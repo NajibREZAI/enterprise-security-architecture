@@ -101,8 +101,3 @@ privileged access management and centralised detection.
 Risk scores and ownership are proposed design assessments.
 Residual risks will be reassessed after control implementation.
 
----
-
-> This current risk assessment was developed by Najib Rezai
-> for enterprise cybersecurity architecture demonstration
-> and professional portfolio purposes based on the given fictional business scenario.
