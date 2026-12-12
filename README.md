@@ -1,8 +1,4 @@
-# enterprise-security-architecture
-Enterprise cybersecurity architecture design covering Zero Trust, Microsoft Defender XDR, Azure security, Sentinel SIEM/SOAR, risk management and regulatory compliance.
-
-
-# 🛡️ Enterprise Security Architecture
+# Enterprise Security Architecture
 
 ### FinRetail Global — Enterprise Cybersecurity Transformation
 
@@ -17,7 +13,7 @@ Enterprise cybersecurity architecture design covering Zero Trust, Microsoft Defe
 
 ---
 
-## 📌 Executive Summary
+## Executive Summary
 
 An enterprise cybersecurity architecture project
 designed to transform the security posture of a
@@ -35,7 +31,7 @@ within an approved AUD $250,000 budget.
 
 ---
 
-## 🏢 Organisation Profile
+## Organisation Profile
 
 | Attribute | Details |
 |---|---|
@@ -52,7 +48,7 @@ within an approved AUD $250,000 budget.
 
 ---
 
-## ⚠️ Business Security Challenges
+## Business Security Challenges
 
 The organisation has experienced three major
 cybersecurity incidents.
@@ -69,7 +65,7 @@ endpoint protection and security monitoring.
 
 ---
 
-## 🎯 Security Objectives
+## Security Objectives
 
 - Implement Zero Trust Architecture.
 - Reduce phishing-related incidents.
@@ -84,7 +80,7 @@ endpoint protection and security monitoring.
 
 ---
 
-## 🏗️ Proposed Enterprise Architecture
+## Proposed Enterprise Architecture
 
 ```mermaid
 flowchart TD
@@ -133,7 +129,7 @@ architecture, not a fully deployed environment.
 
 ---
 
-## 💻 Proposed Technology Stack
+## Proposed Technology Stack
 
 | Security Domain | Technologies |
 |---|---|
@@ -153,7 +149,7 @@ architecture, not a fully deployed environment.
 
 ---
 
-## 📂 Project Roadmap
+## Project Roadmap
 
 | Phase | Project Activity | Status |
 |---|---|---|
@@ -170,7 +166,7 @@ architecture, not a fully deployed environment.
 
 ---
 
-## 📋 Compliance and Security Frameworks
+## Compliance and Security Frameworks
 
 - ASD Essential Eight.
 - ISO/IEC 27001.
@@ -186,7 +182,7 @@ or legal compliance.
 
 ---
 
-## 🎓 Skills Demonstrated
+## Skills Demonstrated
 
 - Enterprise Security Architecture
 - Cybersecurity Risk Assessment
@@ -203,7 +199,7 @@ or legal compliance.
 
 ---
 
-## 🔗 Related Cybersecurity Projects
+## Related Cybersecurity Projects
 
 [Microsoft Entra Identity Security](https://github.com/NajibREZAI/microsoft-entra-identity-security)
 
@@ -218,7 +214,7 @@ SharePoint security.
 
 **Najib Rezai**
 
-Cybersecurity | Security Operations | Cloud Security |
+Cybersecurity Engineer | Security Operations | Cloud Security |
 Identity Security | Enterprise Security Architecture
 
 ---
@@ -229,14 +225,5 @@ This project is developed by Najib Rezai for
 educational, practical demonstration and
 professional cybersecurity portfolio purposes.
 
-It is based on the Enterprise Security Architecture
-Design Case Study from the Zero to Cybersecurity Hero
-workshop.
-
 The project uses a simulated enterprise scenario
 and authorised cybersecurity lab environments.
-
-Proposed architecture, practical implementation
-and verified security outcomes are documented
-separately. No production access or formal
-compliance certification is claimed.
