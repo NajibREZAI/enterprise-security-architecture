@@ -195,5 +195,4 @@ Targets are proposed and have not yet been measured.
 - [Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint)
 - [Microsoft Intune Endpoint Security](https://learn.microsoft.com/en-us/intune/intune-service/protect/endpoint-security)
 - [Attack Surface Reduction](https://learn.microsoft.com/en-us/defender-endpoint/overview-attack-surface-reduction)
-> the proposed target architecture.
 
