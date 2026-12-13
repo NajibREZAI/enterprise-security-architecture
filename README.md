@@ -156,11 +156,11 @@ architecture, not a fully deployed environment.
 | 01 | Business Requirements | MISSION ACCOMPLISHED |
 | 02 | Risk Assessment and Gap Analysis | MISSION ACCOMPLISHED |
 | 03 | Zero Trust and Identity Architecture | MISSION ACCOMPLISHED |
-| 04 | Endpoint and Email Security | In progress |
+| 04 | Endpoint and Email Security | MISSION ACCOMPLISHED |
 | 05 | Cloud and Network Security | In progress |
-| 06 | Data Protection and Resilience | Planning |
-| 07 | SOC, SIEM and SOAR | Planning |
-| 08 | Governance and Compliance | planning |
+| 06 | Data Protection and Resilience | In progress |
+| 07 | SOC, SIEM and SOAR | In progress |
+| 08 | Governance and Compliance | In progress |
 | 09 | Budget and Implementation Roadmap | Planned |
 | 10 | Practical Validation and Portfolio Completion | Planned |
 
