@@ -176,25 +176,6 @@ enterprise target state.
 Practical implementation and verified security
 outcomes will be documented separately.
 
-
----
-
-## 🏗️ Security Architecture
-
-| Architecture Domain | Documentation | Status |
-|---|---|---|
-| Zero Trust Architecture | [View Design](03-security-architecture/zero-trust-architecture.md) | ✅ Designed |
-| Hybrid Identity Security | [View Design](03-security-architecture/identity-security.md) | ✅ Designed |
-| Endpoint Security | [View Design](03-security-architecture/endpoint-security.md) | ✅ Designed |
-| Email Security | [View Design](03-security-architecture/email-security.md) | ✅ Designed |
-| Cloud Security | Coming Next | 🟡 Planned |
-| Network Security | Coming Next | 🟡 Planned |
-| Data Protection | Pending | 🟡 Planned |
-| SOC Architecture | Pending | 🟡 Planned |
-
----
-
-
 ---
 
 ## References
