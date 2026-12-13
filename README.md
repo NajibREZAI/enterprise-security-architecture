@@ -157,7 +157,7 @@ architecture, not a fully deployed environment.
 | 02 | Risk Assessment and Gap Analysis | MISSION ACCOMPLISHED |
 | 03 | Zero Trust and Identity Architecture | MISSION ACCOMPLISHED |
 | 04 | Endpoint and Email Security | MISSION ACCOMPLISHED |
-| 05 | Cloud and Network Security | In progress |
+| 05 | Cloud and Network Security | MISSION ACCOMPLISHED |
 | 06 | Data Protection and Resilience | In progress |
 | 07 | SOC, SIEM and SOAR | In progress |
 | 08 | Governance and Compliance | In progress |
