@@ -138,5 +138,31 @@ Evidence must be securely preserved and sanitised
 before publication.
 
 
+## 4. Incident Escalation
+
+| Incident Type | Escalation |
+|---|---|
+| Account compromise | Identity Administrator and Security Manager |
+| Ransomware | Security Manager and Infrastructure Team |
+| Cloud data exposure | Cloud Engineer and Compliance Officer |
+| Potential privacy breach | Compliance Officer and Management |
+| Critical business disruption | Executive Management |
+
+## 5. Automation Safety
+
+High-impact actions require authorised approval,
+least-privilege permissions and audit logging.
+
+Emergency accounts and critical production
+systems require special handling.
+
+## 6. Implementation Status
+
+These playbooks represent proposed incident
+response procedures and automation workflows.
+
+Logic Apps deployment and practical response
+validation will be documented separately.
+
 
 
