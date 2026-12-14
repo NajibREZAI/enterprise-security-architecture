@@ -1,4 +1,4 @@
-# 📸 Practical Security Evidence and Supporting Projects
+# Practical Security Evidence and Supporting Projects
 
 **Author:** Najib Rezai
 
@@ -97,11 +97,7 @@ from the validation results of this architecture project.
 
 ---
 
-## A Note to Prospective Employers
-
-I welcome prospective employers and cybersecurity
-professionals to review my projects, technical
-documentation and supporting practical evidence.
+## A Simple Note
 
 These projects reflect my commitment to continuous
 learning, hands-on technical development and understanding
