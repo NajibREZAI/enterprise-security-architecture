@@ -148,16 +148,16 @@ flowchart LR
 
 | Field | Investigation Record |
 |---|---|
-| Hunt ID | |
-| Date | |
-| Analyst | Najib Rezai |
-| Hypothesis | |
-| Data Source | |
-| Query | |
-| Findings | |
-| False Positives | |
-| Conclusion | |
-| Recommended Action | |
+| Hunt ID | Najib-1125 |
+| Date | Today 14.12.2026 |
+| Analyst | Najib |
+| Hypothesis | Pending/awaiting data |
+| Data Source | Pending/awaiting data |
+| Query | Pending/awaiting data |
+| Findings | Pending/awaiting data |
+| False Positives | Pending/awaiting data |
+| Conclusion | Pending/awaiting data |
+| Recommended Action | NOT yet decided/known |
 
 ## 4. Proposed Hunting Schedule
 
