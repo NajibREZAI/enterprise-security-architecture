@@ -158,11 +158,11 @@ architecture, not a fully deployed environment.
 | 03 | Zero Trust and Identity Architecture | MISSION ACCOMPLISHED |
 | 04 | Endpoint and Email Security | MISSION ACCOMPLISHED |
 | 05 | Cloud and Network Security | MISSION ACCOMPLISHED |
-| 06 | Data Protection and Resilience | In progress |
+| 06 | Data Protection and Resilience | COMPLETED |
 | 07 | SOC, SIEM and SOAR | In progress |
 | 08 | Governance and Compliance | In progress |
-| 09 | Budget and Implementation Roadmap | Planned |
-| 10 | Practical Validation and Portfolio Completion | Planned |
+| 09 | Budget and Implementation Roadmap | In progress |
+| 10 | Practical Validation and Portfolio Completion | In progress |
 
 ---
 
